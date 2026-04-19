@@ -1,0 +1,12 @@
+# Protect sensitive directories from direct web access
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(includes|db|config\.php)(/|$) - [F,L]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>

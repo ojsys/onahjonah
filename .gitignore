@@ -1,0 +1,18 @@
+# SQLite database (keep out of git — server will generate its own)
+db/*.db
+db/*.db-wal
+db/*.db-shm
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep
+
+# macOS
+.DS_Store
+
+# Claude Code local files
+.claude/
+
+# Editor
+.vscode/
+*.swp
